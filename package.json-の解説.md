@@ -7,7 +7,7 @@ npm run *** で実行されるコマンドです。start のみ run は不要。
 
 * ### mongo-express:start
 
-    MongoDB の GUI ツールである mongo-express を起動します。Docker で開発環境を構築した場合はこのコマンドで起動する必要はありません。mongo-express はコンテナを起動するだけで利用できます。
+    MongoDB の GUI ツールである mongo-express を起動します。Docker で開発環境を構築した場合はこのコマンドで起動する必要はありません。コンテナを起動するだけで利用できます。
 
 * ### dev
 
