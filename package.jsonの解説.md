@@ -2,7 +2,7 @@
 <br><br>
 
 ## scripts
-npm run *** で実行されるコマンドです。start のみ run は不要。
+npm run *** で実行できるコマンドです。start のみ run は不要。
 <br>
 
 * ### mongo-express:start
