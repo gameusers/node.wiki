@@ -1,4 +1,3 @@
-# package.json
 [package.json](https://github.com/gameusers/node/blob/main/package.json) のスクリプトと導入されているパッケージについて解説します。
 <br><br>
 
