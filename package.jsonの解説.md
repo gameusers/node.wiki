@@ -55,13 +55,13 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     1000 以上のアイコンが使えるようになります。
 
 * ### [accept-language-parser](https://github.com/opentable/accept-language-parser)
-    HTTP リクエストの accept-language ヘッダを解析して、品質順に並べられた言語オブジェクトの配列を生成します。現在は日本語のみなので利用していませんが、多言語対応する際に必要になると思います。
+    HTTP リクエストの accept-language ヘッダを解析して、品質順に並べられた言語オブジェクトの配列を生成します。現在は日本語のみなので利用していませんが、多言語化する際に必要になると思います。
 
 * ### [bcryptjs](https://github.com/dcodeIO/bcrypt.js)
     パスワードをハッシュ化する際に利用しているパッケージです。
 
 * ### [chalk](https://github.com/chalk/chalk)
-    ターミナルに出力する際に色をつけることができます。
+    ターミナルの出力に色をつけることができます。
     ```
     console.log(chalk`
       _id: {green ${_id}}
@@ -75,7 +75,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     Express 用。Cookie ヘッダを解析し、Cookie 名をキーにしたオブジェクトを req.cookies に格納します。オプションとして、秘密の文字列を渡して署名付きクッキーのサポートを有効にすることもできます。この場合、他のミドルウェアが使用できるように req.secret を割り当てます。
 
 * ### [cpx](https://github.com/mysticatea/cpx)
-    OS に依存しないファイルのコピーを行うことができます。今のところ使用していません。
+    OS に依存しないファイルのコピーを行うことができます。
 
 * ### [csrf](https://github.com/pillarjs/csrf)
     CSRFトークンを作成し、検証も行います。
@@ -111,19 +111,19 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     クッキーを扱うためのシンプルで軽量な JavaScript API。
 
 * ### [keycode](https://github.com/timoxley/keycode)
-    キーボードを押したキーによって処理を変える際に利用しています。
+    キーボードのキーによって処理を変えたいときに利用します。
 
 * ### [lodash](https://lodash.com/)
     ユーティリティー関数を集めたライブラリです。
 
 * ### [mkdirp](https://github.com/isaacs/node-mkdirp)
-    ディレクトリを作成します。
+    ディレクトリを作成できます。
 
 * ### [moment](https://momentjs.com/)
     日時の操作を行います。
 
 * ### [mongo-express](https://github.com/mongo-express/mongo-express)
-    MongoDB 用。データベースを可視化するGUIツールです。データベースの構成を確認する際に便利です。
+    MongoDB 用。データベースを可視化する GUI ツールです。データベースの構成を確認する際に便利です。
 
 * ### [mongoose](https://mongoosejs.com/)
     MongoDB 用。MongoDB にスキーマを設定できるようにします。
@@ -131,20 +131,98 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
 * ### [multer](https://github.com/expressjs/multer)
     Multer は主にファイルのアップロードに使われる multipart/form-data を扱うための node.js のミドルウェアです。
 
-* ### [next](https://nextjs.org/)
+* ### [next](https://nextjs.org/) / [日本語ドキュメント](https://nextjs-ja-translation-docs.vercel.app/)
     Next.js は非常に高機能な React 用のフレームワークです。サーバーサイドレンダリング、ファイルベースルーティング機能が利用できます。webpack の設定を細かく書かなくてもいいのも楽です。
 
-* ### []()
-    
+* ### [next-offline](https://github.com/hanford/next-offline)
+    このパッケージを使うことで、PCやスマートフォンなどに Game Users をインストールできるようになります。
 
-* ### []()
-    
+* ### [node-cron](https://github.com/node-cron/node-cron)
+    Node.js の Cron です。定期的に処理を実行できるようになります。push 通知の送信に利用しています。
 
-* ### []()
-    
+* ### [nodemailer](https://nodemailer.com/)
+    メールを送信できるようになります。
 
-* ### []()
-    
+* ### [notistack](https://www.iamhosseindhv.com/notistack)
+    ページ上の通知に利用する snackbar を表示させることができます。キューに追加していけるので複数の通知を順番に表示することができます。
 
-* ### []()
-    
+* ### [nprogress](https://github.com/rstacruz/nprogress)
+    Ajax アプリケーション用のスリムなプログレスバー。Google、YouTube、Medium にインスパイアされています。
+
+* ### [passport](http://www.passportjs.org/)
+    Node.js のログイン用ミドルウェアです。ID とパスワードのログインに加えて、Facebook、Twitter、Google などのアカウントもログインに利用できるようになります。
+
+* ### [passport-local](https://github.com/jaredhanson/passport-local)
+    passport 用。基本的な ID とパスワードでのログインを実装できます。
+
+* ### [rc-pagination](https://react-component.github.io/pagination)
+    ページネーション（ページの切り替え機能）を提供してくれるパッケージです。
+
+* ### [react](https://ja.reactjs.org/)
+    ユーザインターフェース構築のための JavaScript ライブラリ。
+
+* ### [react-autosize-textarea](https://github.com/buildo/react-autosize-textarea)
+    改行に合わせて高さの変わるテキストエリアを利用できます。
+
+* ### [react-dom](https://ja.reactjs.org/docs/react-dom.html)
+    React をインストールする際に一緒に入れた気がしますが、現在も変わらず必要なんでしょうか？
+
+* ### [react-google-recaptcha-v3](https://github.com/t49tran/react-google-recaptcha-v3)
+    ログイン、アカウント作成時に reCAPTCHA を導入しています。
+
+* ### [react-intl](https://formatjs.io/docs/getting-started/installation/)
+    多言語化する際に利用します。現在は日本語のみで動いていますが、将来的なことを見越して入れています。
+
+* ### [react-linkify](http://tasti.github.io/react-linkify/)
+    テキスト内に URL が存在している場合、リンクタグに変換できます。
+
+* ### [react-measure](https://github.com/souporserious/react-measure)
+    React コンポーネントの高さ、横幅を計測できます。
+
+* ### [react-modal-video](https://appleple.github.io/react-modal-video/)
+    YouTube などの動画をモーダルウィンドウで開くことができます。
+
+* ### [react-scroll](https://github.com/fisshy/react-scroll)
+    ページの任意の場所にスクロールできます。
+
+* ### [react-spring](https://github.com/pmndrs/react-spring)
+    アニメーションライブラリです。スクロールに合わせてヘッダーを移動させるために利用しています。
+
+* ### [rimraf](https://github.com/isaacs/rimraf)
+    ファイルやディレクトリを削除できます。
+
+* ### [simple-react-lightbox](https://github.com/michelecocuccio/simple-react-lightbox)
+    画像をまとめてモーダルウィンドウで表示させることができます。
+
+* ### [swiper](https://github.com/nolimits4web/Swiper)
+    スライダー機能を実装できます。トップページのカード、各ページに表示されているフィードのスライドに利用しています。
+
+* ### [twitter](https://github.com/desmondmorris/node-twitter)
+    Twitter で Tweet を行えます。公式 Twitter の投稿に利用しています。
+
+* ### [unstated-next](https://github.com/jamiebuilds/unstated-next)
+    React の State 管理ライブラリです。以前に Redux を使ったことがあるのですが、記述量が多すぎるのでシンプルなこちらを採用してみました。
+
+* ### [validator](https://github.com/validatorjs/validator.js)
+    バリデーションライブラリです。バリデーション時にストリング型であることが求められます。
+
+* ### [web-push](https://github.com/web-push-libs/web-push)
+    プッシュ通知の送信が行えます。
+
+* ### [winston](https://github.com/winstonjs/winston)
+    [ログ](https://github.com/gameusers/node/tree/main/log)の保存に利用しています。ログとして必要な情報がすべて保存できているかわかりません。
+
+* ### [zxcvbn](https://github.com/dropbox/zxcvbn)
+    パスワードの強度を計測できます。
+<br><br>
+
+
+## devDependencies
+開発用に利用しているパッケージです。
+<br>
+
+* ### [prettier](https://github.com/prettier/prettier)
+    コードフォーマッターです。
+
+* ### [pretty-quick](https://github.com/azz/pretty-quick)
+    Prettier 用。変更されたファイルのみフォーマットします。コミット前に自動でフォーマットがかかる設定にしたかったのですが、設定がうまく行きませんでした。お手数ですが、エディターの拡張機能を利用するか、コミット前に npm run format を入力してください。
