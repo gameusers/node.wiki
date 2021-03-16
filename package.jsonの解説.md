@@ -213,7 +213,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     [ログ](https://github.com/gameusers/node/tree/main/log)の保存に利用しています。ログとして必要な情報がすべて保存できているかわかりません。
 
 * ### [zxcvbn](https://github.com/dropbox/zxcvbn)
-    パスワードの強度を計測できます。
+    パスワードの強度を計測できます。アカウント作成時、ログインパスワード変更時に、強度が低すぎるパスワードは弾くようにしています。
 <br><br>
 
 
