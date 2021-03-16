@@ -165,7 +165,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     改行に合わせて高さの変わるテキストエリアを利用できます。
 
 * ### [react-dom](https://ja.reactjs.org/docs/react-dom.html)
-    React をインストールする際に一緒に入れた気がしますが、現在も変わらず必要なんでしょうか？
+    React をインストールする際に一緒に入れた気がしますが、現在も変わらず必要なのでしょうか？
 
 * ### [react-google-recaptcha-v3](https://github.com/t49tran/react-google-recaptcha-v3)
     ログイン、アカウント作成時に reCAPTCHA を導入しています。
