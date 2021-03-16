@@ -221,7 +221,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
 開発用に利用しているパッケージです。
 <br>
 
-* ### [prettier](https://github.com/prettier/prettier)
+* ### [prettier](https://prettier.io/)
     コードフォーマッターです。
 
 * ### [pretty-quick](https://github.com/azz/pretty-quick)
