@@ -104,6 +104,42 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
 * ### [imagemin-svgo](https://github.com/imagemin/imagemin-svgo)
     imagemin のプラグイン。SVG 画像用。
 
+* ### [jimp](https://github.com/oliver-moran/jimp)
+    画像をリサイズする際に利用しています。
+
+* ### [js-cookie](https://github.com/js-cookie/js-cookie)
+    クッキーを扱うためのシンプルで軽量な JavaScript API。
+
+* ### [keycode](https://github.com/timoxley/keycode)
+    キーボードを押したキーによって処理を変える際に利用しています。
+
+* ### [lodash](https://lodash.com/)
+    ユーティリティー関数を集めたライブラリです。
+
+* ### [mkdirp](https://github.com/isaacs/node-mkdirp)
+    ディレクトリを作成します。
+
+* ### [moment](https://momentjs.com/)
+    日時の操作を行います。
+
+* ### [mongo-express](https://github.com/mongo-express/mongo-express)
+    MongoDB 用。データベースを可視化するGUIツールです。データベースの構成を確認する際に便利です。
+
+* ### [mongoose](https://mongoosejs.com/)
+    MongoDB 用。MongoDB にスキーマを設定できるようにします。
+
+* ### [multer](https://github.com/expressjs/multer)
+    Multer は主にファイルのアップロードに使われる multipart/form-data を扱うための node.js のミドルウェアです。
+
+* ### [next](https://nextjs.org/)
+    Next.js は非常に高機能な React 用のフレームワークです。サーバーサイドレンダリング、ファイルベースルーティング機能が利用できます。webpack の設定を細かく書かなくてもいいのも楽です。
+
+* ### []()
+    
+
+* ### []()
+    
+
 * ### []()
     
 
