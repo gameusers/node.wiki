@@ -132,7 +132,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     Multer は主にファイルのアップロードに使われる multipart/form-data を扱うための node.js のミドルウェアです。
 
 * ### [next](https://nextjs.org/) / [日本語ドキュメント](https://nextjs-ja-translation-docs.vercel.app/)
-    Next.js は非常に高機能な React 用のフレームワークです。サーバーサイドレンダリング、ファイルベースルーティング機能が利用できます。webpack の設定を細かく書かなくてもいいのも楽です。
+    Next.js は非常に高機能な React 用のフレームワークです。サーバーサイドレンダリング、ファイルベースルーティング機能が利用できます。webpack の設定を細かく書かなくていいのも楽です。
 
 * ### [next-offline](https://github.com/hanford/next-offline)
     このパッケージを使うことで、PCやスマートフォンなどに Game Users をインストールできるようになります。
@@ -225,4 +225,4 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     コードフォーマッターです。
 
 * ### [pretty-quick](https://github.com/azz/pretty-quick)
-    Prettier 用。変更されたファイルのみフォーマットします。コミット前に自動でフォーマットがかかる設定にしたかったのですが、設定がうまく行きませんでした。お手数ですが、エディターの拡張機能を利用するか、コミット前に npm run format を入力してください。
+    Prettier 用。変更されたファイルのみフォーマットします。コミット前に自動でフォーマットがかかる設定にしたかったのですが、設定がうまく行きませんでした。お手数ですが、エディターの Prettier 拡張機能を利用するか、コミット前に npm run format を入力してください。
