@@ -28,3 +28,63 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
 * ### format
 
     [Prettier](https://prettier.io/) というコードフォーマッターで、すべてのファイルをフォーマットします。コミット前に必ずフォーマットを行ってください。お使いのエディターで Prettier の拡張機能が存在している場合はそちらを利用してください。
+<br><br>
+
+
+## dependencies
+利用しているパッケージです。
+<br>
+
+* ### [@emotion/babel-plugin](https://github.com/emotion-js/emotion/tree/master/packages/babel-plugin)
+
+    スタイルシートを記述するためのライブラリの emotion で利用します。[.babelrc](https://github.com/gameusers/node/blob/main/.babelrc) に設定を書きます。おそらく必要なんだと思いますが、導入時のことを忘れてしまったので、もしかしたら不要かもしれません。
+
+* ### [@emotion/react](https://emotion.sh/docs/introduction#react)
+    emotion 用。React で利用する際に必要です。
+
+* ### [@emotion/styled](https://emotion.sh/docs/introduction#react)
+    emotion 用。上に同じです。const Button = styled.button この書き方（[styled-components](https://styled-components.com/) 形式）で書く際に必要なのですが、使用していないので不要かもしれません。
+
+* ### [@icons-pack/react-simple-icons](https://github.com/icons-pack/react-simple-icons)
+    Twitter、Facebook、Instagram、YouTube など、有名なサービスや企業の SVG アイコンを利用する際のパッケージです。[Simple Icons](https://simpleicons.org/)
+
+* ### [@material-ui/core](https://material-ui.com/)
+    React のデザイン済みコンポーネント集です。
+
+* ### [@material-ui/icons](https://material-ui.com/components/material-icons/)
+    1000 以上のアイコンが使えるようになります。
+
+* ### [accept-language-parser](https://github.com/opentable/accept-language-parser)
+    HTTPリクエストのaccept-languageヘッダを解析して、品質順に並べられた言語オブジェクトの配列を生成します。現在は日本語のみなので利用していませんが、多言語対応する際に必要になると思います。
+
+* ### [bcryptjs](https://github.com/dcodeIO/bcrypt.js)
+    パスワードをハッシュ化する際に利用しているパッケージです。
+
+* ### [chalk](https://github.com/chalk/chalk)
+    ターミナルに出力する際に色をつけることができます。
+    ```
+    console.log(chalk`
+      _id: {green ${_id}}
+    `);
+    ```
+
+* ### [connect-mongo](https://github.com/jdesboeufs/connect-mongo)
+    Express で MongoDB のセッションを扱う際に必要。新しいバージョンになりましたが、書き方がわからないので旧バージョンのまま利用しています。
+
+* ### [cookie-parser](https://github.com/expressjs/cookie-parser)
+    Express 用。Cookie ヘッダを解析し、Cookie 名をキーにしたオブジェクトを req.cookies に格納します。オプションとして、秘密の文字列を渡して署名付きクッキーのサポートを有効にすることもできます。この場合、他のミドルウェアが使用できるように req.secret を割り当てます。
+
+* ### []()
+    
+
+* ### []()
+    
+
+* ### []()
+    
+
+* ### []()
+    
+
+* ### []()
+    
