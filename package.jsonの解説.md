@@ -201,7 +201,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     Twitter で Tweet を行えます。公式 Twitter の投稿に利用しています。
 
 * ### [unstated-next](https://github.com/jamiebuilds/unstated-next)
-    React の State 管理ライブラリです。以前に Redux を使ったことがあるのですが、記述量が多すぎるのでシンプルなこちらを採用してみました。
+    React の State 管理ライブラリです。以前 Redux を使ったことがあるのですが、記述量が多すぎるのでシンプルなこちらを採用してみました。
 
 * ### [validator](https://github.com/validatorjs/validator.js)
     バリデーションライブラリです。バリデーション時にストリング型であることが求められます。
