@@ -55,7 +55,7 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     1000 以上のアイコンが使えるようになります。
 
 * ### [accept-language-parser](https://github.com/opentable/accept-language-parser)
-    HTTPリクエストのaccept-languageヘッダを解析して、品質順に並べられた言語オブジェクトの配列を生成します。現在は日本語のみなので利用していませんが、多言語対応する際に必要になると思います。
+    HTTP リクエストの accept-language ヘッダを解析して、品質順に並べられた言語オブジェクトの配列を生成します。現在は日本語のみなので利用していませんが、多言語対応する際に必要になると思います。
 
 * ### [bcryptjs](https://github.com/dcodeIO/bcrypt.js)
     パスワードをハッシュ化する際に利用しているパッケージです。
@@ -69,16 +69,40 @@ npm run *** で実行できるコマンドです。start のみ run は不要。
     ```
 
 * ### [connect-mongo](https://github.com/jdesboeufs/connect-mongo)
-    Express で MongoDB のセッションを扱う際に必要。新しいバージョンになりましたが、書き方がわからないので旧バージョンのまま利用しています。
+    Express で MongoDB のセッションを扱う際に必要。新しいバージョンになりましたが、新バージョンに対応した書き方がわからなかったので、旧バージョンのまま利用しています。
 
 * ### [cookie-parser](https://github.com/expressjs/cookie-parser)
     Express 用。Cookie ヘッダを解析し、Cookie 名をキーにしたオブジェクトを req.cookies に格納します。オプションとして、秘密の文字列を渡して署名付きクッキーのサポートを有効にすることもできます。この場合、他のミドルウェアが使用できるように req.secret を割り当てます。
 
-* ### []()
-    
+* ### [cpx](https://github.com/mysticatea/cpx)
+    OS に依存しないファイルのコピーを行うことができます。今のところ使用していません。
 
-* ### []()
-    
+* ### [csrf](https://github.com/pillarjs/csrf)
+    CSRFトークンを作成し、検証も行います。
+
+* ### [express](http://expressjs.com/)
+    Node.js のフレームワーク。
+
+* ### [express-session](https://github.com/expressjs/session)
+    Express 用。セッションを扱う際に利用します。
+
+* ### [form-data](https://github.com/form-data/form-data)
+    読み取り可能な「multipart/form-data」ストリームを作成するライブラリです。他のウェブアプリケーションへのフォーム送信やファイルアップロードに使用できます。
+
+* ### [imagemin](https://github.com/imagemin/imagemin)
+    画像を圧縮します。
+
+* ### [imagemin-gifsicle](https://github.com/imagemin/imagemin-gifsicle)
+    imagemin のプラグイン。GIF 画像用。
+
+* ### [imagemin-mozjpeg](https://github.com/imagemin/imagemin-mozjpeg)
+    imagemin のプラグイン。JPEG 画像用。
+
+* ### [imagemin-pngquant](https://github.com/imagemin/imagemin-pngquant)
+    imagemin のプラグイン。PNG 画像用。
+
+* ### [imagemin-svgo](https://github.com/imagemin/imagemin-svgo)
+    imagemin のプラグイン。SVG 画像用。
 
 * ### []()
     
