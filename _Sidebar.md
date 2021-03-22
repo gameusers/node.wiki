@@ -2,7 +2,7 @@
 * [package.jsonの解説](https://github.com/gameusers/node/wiki/package.json%E3%81%AE%E8%A7%A3%E8%AA%AC)
 * [ディレクトリ構成](https://github.com/gameusers/node/wiki/%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%A7%8B%E6%88%90)
 * [Commitルール](https://github.com/gameusers/node/wiki/Commit%E3%83%AB%E3%83%BC%E3%83%AB)
-* コードのフォーマット
+* [コードのフォーマット](https://github.com/gameusers/node/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 * 本番環境のスペック
 * ライセンスについて
 * 開発者同士のディスカッション
