@@ -6,4 +6,4 @@
 * [本番環境について](https://github.com/gameusers/node/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [ライセンスについて](https://github.com/gameusers/node/wiki/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [開発者同士のディスカッション](https://github.com/gameusers/node/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%8C%E5%A3%AB%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3)
-* [財宝💰💴💵💶](https://github.com/gameusers/node/wiki/%E8%B2%A1%E5%AE%9D%F0%9F%92%B0%F0%9F%92%B4%F0%9F%92%B5%F0%9F%92%B6)
+* [お宝の分配💰💍💎](https://github.com/gameusers/node/wiki/%E3%81%8A%E5%AE%9D%E3%81%AE%E5%88%86%E9%85%8D%F0%9F%92%B0%F0%9F%92%8D%F0%9F%92%8E)
