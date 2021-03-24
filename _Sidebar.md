@@ -5,7 +5,7 @@
 * [コードのフォーマット](https://github.com/gameusers/node/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 * [本番環境について](https://github.com/gameusers/node/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [ライセンスについて](https://github.com/gameusers/node/wiki/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-* 開発者同士のディスカッション
+* [開発者同士のディスカッション](https://github.com/gameusers/node/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%8C%E5%A3%AB%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3)
 * 開発の進め方
 * 基本的なページの解説
 * 世界のメジャールールに従う
