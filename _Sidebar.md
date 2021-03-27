@@ -15,4 +15,4 @@
 <br><br>
 
 **同意のお願い**
-* [参加する際に同意してもらいたいこと](https://github.com/gameusers/node/wiki/%E5%90%8C%E6%84%8F)
+* [参加する際の同意](https://github.com/gameusers/node/wiki/%E5%90%8C%E6%84%8F)
